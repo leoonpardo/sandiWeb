@@ -1,0 +1,26 @@
+* {
+    margin : 0;
+}
+body {
+    background-color: rgb(45, 45, 24);
+}
+.cabesera {
+    background-color: rgb(122, 37, 22);
+    height: 80px;    
+    width: 100%;  
+}
+#carrusel_container {
+    overflow : hidden;
+    width : 100%; 
+}
+#carrusel {
+    display: flex; 
+}
+#car_item {
+    width : 25%;
+    flex: 0 0 100%; /* cada item ocupa todo el ancho */
+}
+#car_item img {
+    width:100%;
+    display:block 
+}
